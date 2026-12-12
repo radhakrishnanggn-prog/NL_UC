@@ -1,0 +1,6 @@
+{
+  "name": "UC 90-Day Repeat Discovery Engine",
+  "description": "AI-powered consumer growth discovery engine analyzing public home-service feedback, bias-calibrated churn signals, and 90-day repeat booking opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
